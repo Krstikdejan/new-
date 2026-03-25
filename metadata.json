@@ -1,0 +1,5 @@
+{
+  "name": "Video2Prompt",
+  "description": "Convert video clips into detailed descriptive prompts using Google Gemini AI.",
+  "requestFramePermissions": []
+}
